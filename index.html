@@ -1225,10 +1225,10 @@
     const timerFill = document.getElementById('timer-fill');
     const playBtn = document.getElementById('play-btn');
     let playing = true, autoTimer;
-    function slideDuration() {
-      const len = slides[currentIndex].querySelector('.bio-text').textContent.length;
-      return +posters[currentIndex].dataset.intro + Math.max(12000, 7000 + len * 22);
-    }
+  function slideDuration() {
+  const len = slides[currentIndex].querySelector('.bio-text').textContent.length;
+  return +posters[currentIndex].dataset.intro + Math.max(5000, 2500 + len * 10);
+}
     function restartTimer() {
       clearTimeout(autoTimer);
       timerFill.style.transition = 'none';
